@@ -1,0 +1,6 @@
+name: "survey_analysis"
+title: "Survey Analysis"
+description: "触发词「帮我分析问卷」。问卷数据分析：回收质量与样本偏差、量表信度 Cronbach α、NPS、交叉表与卡方检验、开放题编码，样本量与显著性如实报告，不把小样本结论推广到总体。Analyze survey data with sample-bias checks, reliability, NPS and significance reported honestly."
+category: "Data analysis"
+include_in_prompt: true
+version: "0.1.0"
